@@ -1,0 +1,2 @@
+export const config={apiKey:'AIzaSyCc52kS3UKDUAhACiEHyN1okdMHDmiYmtI',authDomain:'digital-materials-lab.firebaseapp.com',projectId:'digital-materials-lab',storageBucket:'digital-materials-lab.firebasestorage.app',messagingSenderId:'719847125404',appId:'1:719847125404:web:0966dd4a800301b6151859'};
+export const vapid='BGeK1PMGYDw1BSc6rJaTMBl8hW8Uul_DbCJbMIy9hVAs5g_80RQwC0DS7Mc0jrCntYhUMquuuvs5oIci0VSV5lo';
